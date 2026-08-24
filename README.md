@@ -32,7 +32,7 @@ apps/all.txt
 ```text
 per-app-proxy-enable: 1
 per-app-proxy-mode: proxy
-per-app-proxy-list: https://raw.githubusercontent.com/lanakod/russian-android-apps/main/apps/all.txt
+per-app-proxy-list: https://raw.githubusercontent.com/lanakod/russian-android-apps/master/apps/all.txt
 ```
 
 Если задача обратная — **российские приложения напрямую, остальные через VPN**, используйте режим `bypass`:
@@ -40,7 +40,7 @@ per-app-proxy-list: https://raw.githubusercontent.com/lanakod/russian-android-ap
 ```text
 per-app-proxy-enable: 1
 per-app-proxy-mode: bypass
-per-app-proxy-list: https://raw.githubusercontent.com/lanakod/russian-android-apps/main/apps/all.txt
+per-app-proxy-list: https://raw.githubusercontent.com/lanakod/russian-android-apps/master/apps/all.txt
 ```
 
 Актуальные параметры INCY следует сверять с документацией проекта.
