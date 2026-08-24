@@ -1,0 +1,5 @@
+com.gpn.azs
+ru.abrr.gas
+ru.pichesky.rosneft
+ru.serebryakovas.lukoilmobileapp
+ru.tatneft.gasstations

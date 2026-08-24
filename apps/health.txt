@@ -1,0 +1,5 @@
+com.apteka.sklad
+com.invitro.app
+ru.getpharma.eapteka
+ru.profmedia.likefm
+ru.smclinic.app.lk

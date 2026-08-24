@@ -1,0 +1,2 @@
+com.match.club
+com.matchtv.rustore

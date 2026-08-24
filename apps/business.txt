@@ -1,0 +1,12 @@
+business.gid.hero
+business.gid.universe
+com.bitrix24.android
+com.loyaltyplant.partner.subway
+com.moi.lms
+ru.hh.android
+ru.hh.employer.android
+ru.intech.lki
+ru.leroymerlin.employee
+ru.lewis.dbo
+ru.rabota.app2
+ru.rt.wfm

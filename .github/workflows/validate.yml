@@ -1,0 +1,35 @@
+name: Validate lists
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 4 * * 1"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate Android package names
+        shell: bash
+        run: |
+          set -euo pipefail
+          grep -RhvE '^[[:space:]]*$|^[[:space:]]*#' apps/*.txt |             while IFS= read -r package; do
+              if ! [[ "$package" =~ ^[A-Za-z0-9_]+([.][A-Za-z0-9_]+)+$ ]]; then
+                echo "Invalid package name: $package"
+                exit 1
+              fi
+            done
+
+      - name: Check duplicates in all.txt
+        shell: bash
+        run: |
+          set -euo pipefail
+          duplicates=$(sort apps/all.txt | uniq -d)
+          if [ -n "$duplicates" ]; then
+            echo "Duplicates found:"
+            echo "$duplicates"
+            exit 1
+          fi
