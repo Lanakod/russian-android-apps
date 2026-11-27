@@ -49,6 +49,7 @@ ru.serebryakovas.lukoilmobileapp
 ru.tele2.mytele2
 ru.vk.store
 ru.vtb24.mobilebanking.android
+com.bank.domrf.v2
 ru.yandex.music
 ru.yandex.weatherplugin
 ru.yandex.yandexmaps
@@ -280,6 +281,7 @@ ru.yandex.telemost
 ru.yozhka
 ruagro.start.tech
 tech.clink.emias.emiasqrcode
+ru.gorparkovki.federal
 travel.ozon.mobile
 tv.ntvplus.app
 tv.ntvplus.app.tv

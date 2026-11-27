@@ -58,3 +58,4 @@ ru.vtb.corporate.android.main_application
 ru.vtb.invest
 ru.vtb.smb
 ru.vtb24.mobilebanking.android
+com.bank.domrf.v2

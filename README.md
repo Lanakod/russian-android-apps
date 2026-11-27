@@ -12,7 +12,7 @@ per-app routing / per-app-proxy.
 
 ## Содержимое
 
-Сейчас в базе: **557 уникальных package names**.
+Сейчас в базе: **559 уникальных package names**.
 
 Основной список:
 
